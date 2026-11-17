@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saksham Chopra | Software Engineer &amp; ML Developer</title>
+  <meta name="description" content="Portfolio of Saksham Chopra, a Computer Science undergraduate at NSUT building FastAPI services, accessible web apps and data dashboards. IEEE-published researcher.">
+  <meta property="og:title" content="Saksham Chopra | Software Engineer &amp; ML Developer">
+  <meta property="og:description" content="FastAPI services, accessible JavaScript web apps, Power BI dashboards and IEEE-published ML research.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Saksham Chopra, home">SC<span>.</span></a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme" class="icon-btn" type="button" aria-label="Switch colour theme">
+        Theme
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <p class="eyebrow">Computer Science · NSUT, Delhi · Class of 2027</p>
+      <h1 id="hero-title">Hi, I'm Saksham.<br><span class="accent">I build and ship software that works.</span></h1>
+      <p class="lead">Python-first developer with working knowledge of Java and JavaScript. I deploy FastAPI services, build accessible web apps, turn data into dashboards, and publish machine-learning research.</p>
+      <div class="cta">
+        <a class="btn primary" href="Saksham_Chopra_Resume.pdf" download>Download resume</a>
+        <a class="btn" href="https://github.com/sunbreather99" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/saksham-chopra-122312240/" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:sakshamchopra549@gmail.com">Email me</a>
+      </div>
+      <ul class="stats" aria-label="Highlights">
+        <li><strong>7.91</strong><span>CGPA / 10</span></li>
+        <li><strong>IEEE</strong><span>published paper</span></li>
+        <li><strong>200+</strong><span>LeetCode problems</span></li>
+        <li><strong>99.01</strong><span>JEE Main percentile</span></li>
+      </ul>
+    </section>
+
+    <section class="wrap" id="about" aria-labelledby="about-h">
+      <h2 id="about-h">About</h2>
+      <div class="two">
+        <p>I'm a B.Tech student in Computer Science and Data Science at Netaji Subhas University of Technology. I like projects where I can take an idea all the way to something running: write the code, measure it, containerize it and put it online.</p>
+        <p>I've built a Dockerized FastAPI backend that compares classic ML against a Transformer, a keyboard-accessible JavaScript app, and a Power BI analytics dashboard. I'm looking for an engineering internship or apprenticeship where I can learn fast and ship real features.</p>
+      </div>
+    </section>
+
+    <section class="wrap" id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
+      <div class="grid">
+
+        <article class="card">
+          <header>
+            <h3>Sentiment Analysis API</h3>
+            <p class="tags"><span>Python</span><span>FastAPI</span><span>DistilBERT</span><span>Docker</span><span>CI/CD</span></p>
+          </header>
+          <p>Backend service for real-time Twitter sentiment inference. It returns predictions and a confidence score, and benchmarks TF-IDF + Logistic Regression against a pretrained DistilBERT Transformer to pick the better-suited model.</p>
+          <ul>
+            <li>FastAPI endpoints with a <code>/predict</code> route</li>
+            <li>Containerized with Docker and deployed on Render</li>
+            <li>Automated with GitHub-based CI/CD workflows</li>
+          </ul>
+          <a class="link" href="https://github.com/sunbreather99/sentiment-devops" rel="noopener">View on GitHub <span aria-hidden="true">→</span><span class="sr"> (Sentiment Analysis API)</span></a>
+        </article>
+
+        <article class="card">
+          <header>
+            <h3>Accessible Task Manager</h3>
+            <p class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>ARIA</span><span>localStorage</span></p>
+          </header>
+          <p>A responsive, deployment-ready task app written with no build step. It uses semantic landmarks, labelled forms and native controls so it works with a keyboard and assistive technology.</p>
+          <ul>
+            <li>Skip link, visible focus states and reduced-motion support</li>
+            <li>Inline validation with <code>aria-invalid</code> and an ARIA live region</li>
+            <li>Client-side persistence with localStorage</li>
+          </ul>
+          <a class="link" href="https://github.com/sunbreather99/accessible-task-manager" rel="noopener">View on GitHub <span aria-hidden="true">→</span><span class="sr"> (Accessible Task Manager)</span></a>
+        </article>
+
+        <article class="card">
+          <header>
+            <h3>Tesla Stock Analysis Dashboard</h3>
+            <p class="tags"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Excel</span></p>
+          </header>
+          <p>Interactive dashboard over 2010–2022 TSLA market data, built to surface trends, volatility and market sentiment.</p>
+          <ul>
+            <li>Cleaned data with Power Query; KPIs written in DAX</li>
+            <li>30-day moving average, annual volume and volatility views</li>
+            <li>Bullish vs bearish day classification for sentiment</li>
+          </ul>
+          <a class="link" href="https://github.com/sunbreather99/Tesla-Stock-Analysis-PowerBI" rel="noopener">View on GitHub <span aria-hidden="true">→</span><span class="sr"> (Tesla Stock Analysis Dashboard)</span></a>
+        </article>
+
+        <article class="card">
+          <header>
+            <h3>Pelican Optimization Algorithm</h3>
+            <p class="tags"><span>Python</span><span>NumPy</span><span>SciPy</span></p>
+          </header>
+          <p>Python implementation of a nature-inspired meta-heuristic for global optimization, tested on standard mathematical benchmark functions.</p>
+          <ul>
+            <li>Controlled experiments across benchmark functions</li>
+            <li>Analysis of convergence stability and computational efficiency</li>
+          </ul>
+          <a class="link" href="https://github.com/sunbreather99/Pelican_Optimization_Algorithm_" rel="noopener">View on GitHub <span aria-hidden="true">→</span><span class="sr"> (Pelican Optimization Algorithm)</span></a>
+        </article>
+
+        <article class="card wide">
+          <header>
+            <h3>SupportRAG-Eval <span class="badge">In progress</span></h3>
+            <p class="tags"><span>Python</span><span>PyTorch</span><span>Hugging Face</span><span>FastAPI</span><span>Docker</span></p>
+          </header>
+          <p>A grounded, multi-agent RAG system for customer-support knowledge. Planned features: hybrid BM25 + dense retrieval, a verifier agent that abstains when an answer is unsupported, and drift detection on query and confidence distributions.</p>
+          <a class="link" href="https://github.com/sunbreather99/supportrag-eval" rel="noopener">Follow on GitHub <span aria-hidden="true">→</span><span class="sr"> (SupportRAG-Eval)</span></a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="wrap" id="experience" aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience</h2>
+      <article class="row">
+        <div class="when">Sep 2026 – Oct 2026</div>
+        <div>
+          <h3>Artificial Intelligence Intern <span class="muted">· InAmigos Foundation</span></h3>
+          <ul>
+            <li>Analyzed social-program, volunteer and fund-utilization data to deliver data-driven insights to the team.</li>
+            <li>Worked on AI and data-driven solutions for social impact, exploring applications for identifying underserved communities, donation tracking and personalized outreach.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="wrap" id="research" aria-labelledby="res-h">
+      <h2 id="res-h">Research</h2>
+      <article class="row">
+        <div class="when">Jul 2025 – Dec 2025</div>
+        <div>
+          <h3>Dermatoscopic Image Classification using Transfer Learning <span class="badge">IEEE conference</span></h3>
+          <ul>
+            <li>Engineered a two-stage transfer learning pipeline using EfficientNet-B0 (CNN) for skin cancer detection, reaching <strong>87.48% accuracy</strong> and a <strong>0.7721 macro F1-score</strong>.</li>
+            <li>Addressed class imbalance with data augmentation and label smoothing, improving minority-class recall and robustness.</li>
+            <li>Ran iterative, metrics-driven experiments; the paper was accepted and published at an IEEE conference.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="wrap" id="skills" aria-labelledby="skills-h">
+      <h2 id="skills-h">Skills</h2>
+      <dl class="skills">
+        <div><dt>Programming</dt><dd>Python, Java, JavaScript, C++, HTML/CSS</dd></div>
+        <div><dt>Mathematics &amp; Statistics</dt><dd>Probability &amp; Statistics, Regression, Classification, Feature Engineering, Model Evaluation</dd></div>
+        <div><dt>Deep Learning &amp; NLP</dt><dd>ANN, CNN, RNN, Transformers, TF-IDF, Lemmatization, Stemming</dd></div>
+        <div><dt>Core CS</dt><dd>Data Structures &amp; Algorithms, OOPS (Java), DBMS (RDBMS)</dd></div>
+        <div><dt>Database</dt><dd>SQL, NoSQL</dd></div>
+        <div><dt>Tools</dt><dd>FastAPI, Docker, Git &amp; GitHub Actions, Power BI, Render</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap" id="more" aria-labelledby="more-h">
+      <h2 id="more-h">Achievements, certifications &amp; education</h2>
+      <div class="three">
+        <div>
+          <h3>Achievements</h3>
+          <ul>
+            <li>JEE Main 2023: 99.01 percentile, AIR 11,574</li>
+            <li>JEE Advanced 2023: AIR 9,825</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Certifications</h3>
+          <ul>
+            <li>Data Analytics with Python (NPTEL)</li>
+            <li>Industrial Internet of Things 4.0 (NPTEL)</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Education</h3>
+          <ul>
+            <li>B.Tech CSDS, NSUT Delhi (2027), CGPA 7.91 / 10</li>
+            <li>CBSE XII, Ahlcon Public School (2023), 88.0%</li>
+            <li>CBSE X, Ahlcon Public School (2021), 89.6%</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap contact" id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Let's talk</h2>
+      <p>I'm open to software engineering internships and apprenticeships. The quickest way to reach me is email.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:sakshamchopra549@gmail.com">sakshamchopra549@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/saksham-chopra-122312240/" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/sunbreather99" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>© <span id="year">2026</span> Saksham Chopra. Built with plain HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
