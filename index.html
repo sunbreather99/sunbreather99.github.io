@@ -1,152 +1,420 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Saksham Chopra | Software Engineering &amp; Machine Learning</title>
-  <meta name="description" content="Saksham Chopra, NSUT 2027. Chest X-ray classification, sentiment analysis APIs and IEEE-published computer vision research.">
-  <meta property="og:title" content="Saksham Chopra | Software Engineering &amp; Machine Learning">
-  <meta property="og:description" content="Computer vision research, NLP and deployed Python services.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://sunbreather99.github.io/assets/og-preview.svg">
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saksham Chopra — ML &amp; Medical Imaging Portfolio</title>
+  <meta
+    name="description"
+    content="Saksham Chopra — Computer Science (Data Science) undergraduate at NSUT (2027) and IEEE-published researcher focused on model evaluation, efficient inference, and training pipelines for medical imaging."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-  <a class="skip" href="#main">Skip to main content</a>
-  <header class="nav">
-    <div class="wrap nav-inner">
-      <a class="brand" href="#top" aria-label="Saksham Chopra, home">SC<span>.</span></a>
-      <nav aria-label="Primary"><ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#research">Research</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul></nav>
-      <button id="theme" class="icon-btn" type="button" aria-label="Switch colour theme">Theme</button>
+<body id="top">
+  <!-- Top Navigation -->
+  <nav class="nav" aria-label="Primary navigation">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Saksham Chopra Home">
+        &lt;SC<span class="accent-cyan">/&gt;</span>
+      </a>
+      <div class="nav-links">
+        <a href="#work">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="btn-pill btn-outline nav-resume" href="Saksham_Chopra_Resume.pdf" download="Saksham_Chopra_Resume.pdf">
+        Résumé <span aria-hidden="true">↓</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="status-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>B.TECH CSDS · NSUT 2027 · IEEE PUBLISHED</span>
+        </div>
+
+        <h1 class="hero-title">
+          Saksham<br />
+          <span class="gradient-text">Chopra</span>
+        </h1>
+
+        <h3 class="hero-subtitle">
+          Model Evaluation <span class="accent-cyan">&amp;</span> Medical Imaging ML
+        </h3>
+
+        <p class="hero-desc">
+          Computer Science (Data Science) undergraduate at NSUT (2027) and IEEE-published
+          researcher focused on model evaluation, efficient inference, and training pipelines
+          for medical imaging. Works in Python with AI coding agents, from multi-seed
+          experiments to containerized model serving.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn-pill btn-fill" href="#work">
+            View projects <span aria-hidden="true">↘</span>
+          </a>
+          <a class="btn-pill btn-outline" href="#contact">
+            Get in touch <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="social-row">
+          <a class="social-link" href="mailto:sakshamchopra549@gmail.com">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+            Email
+          </a>
+          <a class="social-link" href="tel:+918447968842">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +91-8447968842
+          </a>
+          <a class="social-link" href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+          <a class="social-link" href="https://github.com" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+
+      <!-- 3D Particle Canvas Visual -->
+      <div class="hero-art">
+        <div class="canvas-wrap">
+          <canvas id="particle-canvas" aria-label="Animated 3D particle torus knot visualization"></canvas>
+          <span class="float-tag tag-1"><span class="spark">✦</span> PyTorch</span>
+          <span class="float-tag tag-2"><span class="spark">✦</span> Python</span>
+          <span class="float-tag tag-3"><span class="spark">✦</span> FastAPI</span>
+          <span class="float-tag tag-4"><span class="spark">✦</span> Docker</span>
+        </div>
+        <button id="toggle-motion" class="motion-btn" type="button" aria-pressed="false">
+          <span class="motion-icon" aria-hidden="true">Ⅱ</span> PAUSE MOTION
+        </button>
+      </div>
     </div>
   </header>
-  <main id="main">
-    <section class="hero wrap" id="top" aria-labelledby="hero-title">
-      <div class="hero-head">
-        <img class="avatar" src="assets/avatar.svg" alt="Saksham Chopra" width="88" height="88">
-        <div>
-          <p class="eyebrow">Computer Science · NSUT, Delhi · Class of 2027</p>
-          <p class="hero-name">Saksham Chopra</p>
+
+  <main>
+    <!-- 01 / Selected Projects & Research Feature -->
+    <section id="work" class="section">
+      <div class="container">
+        <p class="eyebrow"><span class="accent-cyan">01 /</span> SELECTED PROJECTS</p>
+        <h2 class="section-title">Engineering &amp; Research Work</h2>
+
+        <!-- Featured Card 1: Sentiment Classification API -->
+        <article class="feature-card api-card">
+          <div class="feature-left">
+            <p class="card-eyebrow">FASTAPI · DOCKER · RENDER</p>
+            <h3>Sentiment Classification &amp; Inference Service</h3>
+            <p>
+              Trained TF-IDF (5,000 features) logistic regression on 13,871 tweets and
+              prototyped it alongside pretrained DistilBERT. Served the model through
+              FastAPI, packaged it with Docker, and deployed it to Render.
+            </p>
+            <a class="inline-link" href="https://github.com" target="_blank" rel="noopener noreferrer">
+              View on GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="feature-right flow-box">
+            <p class="flow-eyebrow">HOW A REQUEST WORKS</p>
+            <ol class="flow-list">
+              <li><span class="flow-num">01</span><span>FastAPI receives the input tweet text</span></li>
+              <li><span class="flow-num">02</span><span>TF-IDF extracts 5,000 weighted features</span></li>
+              <li><span class="flow-num">03</span><span>Logistic regression predicts sentiment</span></li>
+              <li><span class="flow-num">04</span><span>Dockerized API returns JSON label on Render</span></li>
+            </ol>
+          </div>
+        </article>
+
+        <!-- Featured Card 2: Missing-Modality 3D Brain Tumor Segmentation -->
+        <article id="research" class="feature-card research-card">
+          <div class="feature-left">
+            <p class="card-eyebrow">B.TECH PROJECT · NSUT · 2026 – PRESENT</p>
+            <h3>Missing-Modality 3D Brain Tumor Segmentation</h3>
+            <p>
+              Building PyTorch training and evaluation pipelines on BraTS 2021
+              (834/208/209 train/val/test), with zero-shot testing on BraTS-Africa across
+              all 15 modality subsets. Modality dropout raised incomplete-modality Dice from
+              <strong class="metric">46.2% to 74.7%</strong> and cut HD95 from about
+              <strong class="metric">259 mm to 30 mm</strong>.
+            </p>
+            <p class="sub-note">
+              Benchmarked a UNETR++-based model against MoME+:
+              <strong class="metric">3.7×</strong> fewer parameters,
+              <strong class="metric">97.2%</strong> fewer GFLOPs per patch, and
+              <strong class="metric">18.4×</strong> lower latency (0.57 s vs 10.5 s per patient).
+              Ablated FiLM conditioning (modest gains) and FFT-based spectral distillation
+              (degraded performance).
+            </p>
+          </div>
+
+          <div class="feature-right chart-box">
+            <p class="flow-eyebrow">MEAN DICE · HIGHER IS BETTER</p>
+            <div class="chart-tabs" role="tablist" aria-label="Segmentation evaluation subset">
+              <button
+                class="chart-tab active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                data-mode="dropout"
+              >
+                Modality Dropout
+              </button>
+              <button
+                class="chart-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-mode="all"
+              >
+                BraTS 2021 (All 4)
+              </button>
+              <button
+                class="chart-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-mode="incomplete"
+              >
+                Incomplete (vs MoME+)
+              </button>
+            </div>
+
+            <div class="bar-group">
+              <div class="bar-meta">
+                <span id="bar-a-label">Without dropout</span>
+                <span id="bar-a-val" class="accent-purple">46.2%</span>
+              </div>
+              <div class="bar-track">
+                <div id="bar-a-fill" class="bar-fill bar-purple" style="width: 46.2%"></div>
+              </div>
+            </div>
+
+            <div class="bar-group">
+              <div class="bar-meta">
+                <span id="bar-b-label">With modality dropout</span>
+                <span id="bar-b-val" class="accent-cyan">74.7%</span>
+              </div>
+              <div class="bar-track">
+                <div id="bar-b-fill" class="bar-fill bar-gradient" style="width: 74.7%"></div>
+              </div>
+            </div>
+
+            <p id="chart-caption" class="chart-caption">
+              Incomplete-modality HD95 also dropped from ~259 mm to 30 mm.
+            </p>
+          </div>
+        </article>
+
+        <!-- Expandable Project Accordions -->
+        <div class="accordion-list">
+          <details class="accordion-item">
+            <summary>
+              <span class="acc-meta">PYTORCH · DENSENET121 · OPENCV</span>
+              <span class="acc-title">Chest X-ray Classification (NIH ChestX-ray14)</span>
+            </summary>
+            <div class="acc-body">
+              <ul>
+                <li>Adapted a published 14-label model and ran distributed training on two T4 GPUs with checkpoint recovery on NIH ChestX-ray14.</li>
+                <li>Evaluated on <strong>25,596 test images</strong>; the DenseNet121 baseline (<strong class="metric">0.8061 macro AUROC</strong>) beat the added attention and label-dependency modules (<strong>0.8015</strong>) in a single-seed, 3-epoch comparison.</li>
+                <li>Wrote a script that checks published per-label metrics and recomputes them from saved predictions.</li>
+              </ul>
+              <a class="inline-link" href="https://github.com" target="_blank" rel="noopener noreferrer">
+                Explore on GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </details>
+
+          <details class="accordion-item">
+            <summary>
+              <span class="acc-meta">NUMERICAL METHODS · NUMPY</span>
+              <span class="acc-title">Pelican Optimization Algorithm</span>
+            </summary>
+            <div class="acc-body">
+              <ul>
+                <li>Built five Python/NumPy hybrids of the optimizer, combining it with <strong>GA, DE, SA, GWO, and ACO</strong>.</li>
+                <li>Evaluated variants on CEC 2014, 2017, 2020, and 2022 suites and four constrained engineering design problems.</li>
+                <li>Compared metaheuristics using convergence curves and <strong>Wilcoxon signed-rank tests</strong>.</li>
+              </ul>
+              <a class="inline-link" href="https://github.com" target="_blank" rel="noopener noreferrer">
+                Explore on GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </details>
         </div>
       </div>
-      <h1 id="hero-title">Hi, I'm Saksham Chopra.<br><span class="accent">I build and evaluate ML systems.</span></h1>
-      <p class="lead">I work on image classification and Python APIs. My projects range from testing attention in chest X-ray models to deploying a sentiment analysis service.</p>
-      <div class="cta">
-        <a class="btn primary" href="Saksham_Chopra_Resume.pdf" download>Download resume</a>
-        <a class="btn" href="https://github.com/sunbreather99" rel="noopener">GitHub</a> <a class="btn" href="https://www.linkedin.com/in/saksham-chopra-122312240/" rel="noopener">LinkedIn</a>
-        <a class="btn" href="mailto:sakshamchopra549@gmail.com">Email me</a>
-      </div>
-      <ul class="stats" aria-label="Highlights">
-        <li><strong>7.91</strong><span>CGPA / 10</span></li>
-        <li><strong>IEEE</strong><span>published paper</span></li>
-        <li><strong>300+</strong><span>LeetCode problems</span></li>
-        <li><strong>99.01</strong><span>JEE Main percentile</span></li>
-      </ul>
     </section>
-    <section class="wrap" id="about" aria-labelledby="about-h">
-      <h2 id="about-h">About</h2>
-      <div class="two">
-        <p>I'm pursuing a B.Tech in Computer Science and Data Science at Netaji Subhas University of Technology. My research focuses on how neural networks classify medical images.</p>
-        <p>I like testing a model against a simple baseline, examining where the predictions differ and making the results accessible through software. I also build keyboard-accessible web apps and interactive dashboards.</p>
-      </div>
-    </section>
-    <section class="wrap" id="projects" aria-labelledby="projects-h">
-      <h2 id="projects-h">Projects</h2>
-      <div class="grid">
-        <article class="card wide">
-          <header>
-            <h3>Chest X-ray Classification</h3>
-            <p class="tags"><span>Python</span><span>PyTorch</span><span>DenseNet121</span><span>GWSA</span><span>LCD</span></p>
-          </header>
-          <p>Our three-person team tested whether spatial attention and label dependencies improve classification across 14 findings on NIH ChestX-ray14.</p>
-          <ul><li>Compared two models on 25,596 test images after three epochs with seed 0</li><li>Test macro AUROC was 0.8061 for DenseNet121 and 0.8015 with GWSA and LCD</li><li>The attention model scored higher on validation but lower on test. It improved test AUROC for 4 of 14 findings.</li></ul>
-          <a class="link" href="https://github.com/sunbreather99/chest-xray-classification" rel="noopener">View on GitHub <span aria-hidden="true">→</span><span class="sr"> (Chest X-ray Classification)</span></a>
-        </article>
-        <article class="card">
-          <header>
-            <h3>Sentiment Analysis API</h3>
-            <p class="tags"><span>Python</span><span>FastAPI</span><span>DistilBERT</span><span>Docker</span><span>CI/CD</span></p>
-          </header>
-          <p>I compared a TF-IDF and logistic regression baseline with a pretrained DistilBERT model for tweet sentiment classification.</p>
-          <ul><li>Built a FastAPI endpoint that returns a prediction and confidence score</li><li>Packaged the API with Docker and deployed it on Render</li><li>Automated deployment with GitHub Actions</li></ul>
-          <a class="link" href="https://github.com/sunbreather99/sentiment-devops" rel="noopener">View on GitHub <span aria-hidden="true">→</span><span class="sr"> (Sentiment Analysis API)</span></a>
-        </article>
-        <article class="card">
-          <header>
-            <h3>Accessible Task Manager</h3>
-            <p class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>ARIA</span><span>localStorage</span></p>
-          </header>
-          <p>A keyboard-accessible task manager built with semantic HTML and native controls.</p>
-          <ul><li>Added skip links, visible focus states and reduced-motion support</li><li>Announced validation errors through an ARIA live region</li><li>Saved tasks locally between sessions</li></ul>
-          <a class="link" href="https://github.com/sunbreather99/accessible-task-manager" rel="noopener">View on GitHub <span aria-hidden="true">→</span><span class="sr"> (Accessible Task Manager)</span></a>
-        </article>
-        <article class="card">
-          <header>
-            <h3>Tesla Stock Analysis Dashboard</h3>
-            <p class="tags"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Excel</span></p>
-          </header>
-          <p>An interactive dashboard for exploring TSLA prices and trading activity from 2010 to 2022.</p>
-          <ul><li>Cleaned records in Power Query and calculated KPIs in DAX</li><li>Compared 30-day moving averages, annual volume and volatility</li><li>Classified trading days by opening and closing prices</li></ul>
-          <a class="link" href="https://github.com/sunbreather99/Tesla-Stock-Analysis-PowerBI" rel="noopener">View on GitHub <span aria-hidden="true">→</span><span class="sr"> (Tesla Stock Analysis Dashboard)</span></a>
-        </article>
-        <article class="card">
-          <header>
-            <h3>Pelican Optimization Algorithm</h3>
-            <p class="tags"><span>Python</span><span>NumPy</span><span>SciPy</span></p>
-          </header>
-          <p>I implemented a population-based search algorithm for global optimization in Python.</p>
-          <ul><li>Ran controlled experiments on benchmark functions</li><li>Compared convergence stability and computational cost across test cases</li></ul>
-          <a class="link" href="https://github.com/sunbreather99/Pelican_Optimization_Algorithm_" rel="noopener">View on GitHub <span aria-hidden="true">→</span><span class="sr"> (Pelican Optimization Algorithm)</span></a>
-        </article>
-        <article class="card wide">
-          <header>
-            <h3>SupportRAG-Eval <span class="badge">In progress</span></h3>
-            <p class="tags"><span>Python</span><span>PyTorch</span><span>Hugging Face</span><span>FastAPI</span><span>Docker</span></p>
-          </header>
-          <p>I am exploring how a customer support assistant can determine when it has enough evidence to answer. The plan combines keyword and dense retrieval, a verification step and monitoring for changes in query patterns.</p>
-          
-          <a class="link" href="https://github.com/sunbreather99/supportrag-eval" rel="noopener">View on GitHub <span aria-hidden="true">→</span><span class="sr"> (SupportRAG-Eval)</span></a>
-        </article>
-      </div>
-    </section>
-    <section class="wrap" id="experience" aria-labelledby="exp-h">
-      <h2 id="exp-h">Experience</h2>
-      <article class="row">
-        <div class="when">Sep 2026 – Oct 2026</div>
-        <div><h3>Artificial Intelligence Intern <span class="muted">· InAmigos Foundation</span></h3>
-          <ul><li>Analyzed volunteer activity and spending across social programs and shared findings with the team.</li><li>Explored how AI could help identify underserved communities, track donations and tailor outreach.</li></ul>
+
+    <!-- 02 / IEEE Publication -->
+    <section id="publication" class="section">
+      <div class="container">
+        <p class="eyebrow"><span class="accent-cyan">02 /</span> PUBLICATION · IEEE RCSM 2025</p>
+        <h2 class="section-title">Dermatoscopic Image Classification using Transfer Learning</h2>
+        <p class="lead-copy">
+          Engineered a two-stage <strong>EfficientNet-B0</strong> pipeline with progressive
+          fine-tuning for multi-class skin lesion classification. Mitigated class imbalance via
+          class-specific data augmentation and label smoothing to improve generalization, and
+          documented empirical findings at an IEEE conference.
+        </p>
+
+        <div class="metrics-strip">
+          <div class="metric-card">
+            <span class="metric-value">87.48%</span>
+            <span class="metric-label">Accuracy</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">0.7721</span>
+            <span class="metric-label">Macro F1</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">0.9792</span>
+            <span class="metric-label">AUROC</span>
+          </div>
         </div>
-      </article>
-    </section>
-    <section class="wrap" id="research" aria-labelledby="res-h">
-      <h2 id="res-h">Research</h2>
-      <article class="row">
-        <div class="when">Jul 2025 – Dec 2025</div>
-        <div><h3>Dermatoscopic Image Classification using Transfer Learning <span class="badge">IEEE conference</span></h3>
-          <ul><li>Developed a two-stage EfficientNet-B0 pipeline for skin lesion classification.</li><li>Used data augmentation and label smoothing. The model achieved <strong>87.48% accuracy</strong> and <strong>0.7721 macro F1</strong>.</li></ul>
-          <a class="link" href="https://doi.org/10.1109/RCSM67767.2025.11507439">Read the paper →</a>
-        </div>
-      </article>
-    </section>
-    <section class="wrap" id="skills" aria-labelledby="skills-h">
-      <h2 id="skills-h">Skills</h2>
-      <dl class="skills"><div><dt>Programming</dt><dd>Python, Java, C++, JavaScript, HTML/CSS</dd></div><div><dt>Machine learning</dt><dd>PyTorch, scikit-learn, CNNs, transfer learning, Transformers, TF-IDF</dd></div><div><dt>Evaluation</dt><dd>Macro AUROC, average precision, F1, model comparison</dd></div><div><dt>Core CS</dt><dd>Data structures and algorithms, OOP, DBMS, computer networks</dd></div><div><dt>Data</dt><dd>SQL, NoSQL, NumPy, SciPy, Power BI</dd></div><div><dt>Engineering</dt><dd>FastAPI, Docker, Git, GitHub Actions, Render</dd></div></dl>
-    </section>
-    <section class="wrap" id="more" aria-labelledby="more-h">
-      <h2 id="more-h">Achievements, certifications &amp; education</h2>
-      <div class="three">
-        <div><h3>Achievements</h3><ul><li>JEE Main 2023 · 99.01 percentile, AIR 11,574</li><li>JEE Advanced 2023 · AIR 9,825</li></ul></div>
-        <div><h3>Certifications</h3><ul><li>Data Analytics with Python (NPTEL)</li><li>Industrial Internet of Things 4.0 (NPTEL)</li></ul></div>
-        <div><h3>Education</h3><ul><li>B.Tech CSDS, NSUT Delhi (2027), CGPA 7.91 / 10</li><li>CBSE XII, Ahlcon Public School (2023), 88.0%</li><li>CBSE X, Ahlcon Public School (2021), 89.6%</li></ul></div>
       </div>
     </section>
-    <section class="wrap contact" id="contact" aria-labelledby="contact-h">
-      <h2 id="contact-h">Let's talk</h2>
-      <p>I'm open to software engineering and machine learning internships and apprenticeships.</p>
-      <div class="cta"><a class="btn primary" href="mailto:sakshamchopra549@gmail.com">sakshamchopra549@gmail.com</a> <a class="btn" href="https://github.com/sunbreather99" rel="noopener">GitHub</a> <a class="btn" href="https://www.linkedin.com/in/saksham-chopra-122312240/" rel="noopener">LinkedIn</a></div>
+
+    <!-- 03 / Professional Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <p class="eyebrow"><span class="accent-cyan">03 /</span> PROFESSIONAL EXPERIENCE</p>
+        <div class="exp-card">
+          <div class="exp-header">
+            <div>
+              <h3 class="exp-role">Artificial Intelligence Intern</h3>
+              <p class="exp-org">InAmigos Foundation</p>
+            </div>
+            <span class="exp-date">Sep 2026 – Oct 2026</span>
+          </div>
+          <ul class="exp-list">
+            <li>Analyzed social-program, volunteer, and fund-utilization data quantitatively to generate operational insights.</li>
+            <li>Evaluated data-driven and AI-based ways to identify underserved communities, track donations, and plan outreach.</li>
+            <li>Compared five AI tools and documented limitations and cases where users should verify outputs.</li>
+            <li>Defined success metrics, identified risks, and outlined prototype plans for three AI use cases.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / About, Skills, Achievements & Education -->
+    <section id="about" class="section">
+      <div class="container">
+        <p class="eyebrow"><span class="accent-cyan">04 /</span> ABOUT &amp; SKILLS</p>
+        <h2 class="section-title">From Delhi, India</h2>
+        <p class="lead-copy">
+          I'm a B.Tech student in Computer Science (Data Science) at Netaji Subhas University
+          of Technology (NSUT), graduating in 2027. I care deeply about rigorous evaluation,
+          reproducible experiments, and efficient inference pipelines for real-world ML.
+        </p>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h4 class="skill-heading">ML</h4>
+            <p class="skill-items">
+              scikit-learn · segmentation · classification · transfer learning · knowledge distillation · transformers
+            </p>
+          </div>
+          <div class="skill-group">
+            <h4 class="skill-heading">Evaluation</h4>
+            <p class="skill-items">
+              Dice · HD95 · AUROC · mAP · macro F1 · ablations · latency &amp; FLOPs benchmarking · hypothesis testing
+            </p>
+          </div>
+          <div class="skill-group">
+            <h4 class="skill-heading">Engineering</h4>
+            <p class="skill-items">
+              Python · C++ · FastAPI · Docker · Git · AI coding agents · Kaggle GPUs
+            </p>
+          </div>
+        </div>
+
+        <div id="education" class="two-col-info">
+          <div class="info-panel">
+            <p class="flow-eyebrow">EDUCATION</p>
+            <div class="table-wrap">
+              <table class="edu-table">
+                <thead>
+                  <tr>
+                    <th>Degree</th>
+                    <th>Institution</th>
+                    <th>Year</th>
+                    <th>Score</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>B.Tech – CSDS</strong></td>
+                    <td>NSUT, Delhi</td>
+                    <td>2027</td>
+                    <td class="accent-cyan">7.91/10</td>
+                  </tr>
+                  <tr>
+                    <td>CBSE Class XII</td>
+                    <td>Ahlcon Public School, Delhi</td>
+                    <td>2023</td>
+                    <td>88.0%</td>
+                  </tr>
+                  <tr>
+                    <td>CBSE Class X</td>
+                    <td>Ahlcon Public School, Delhi</td>
+                    <td>2021</td>
+                    <td>89.6%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="info-panel">
+            <p class="flow-eyebrow">ACHIEVEMENTS &amp; CERTIFICATIONS</p>
+            <ul class="ach-list">
+              <li><strong>JEE Main 2023:</strong> 99.01 percentile (AIR 11,574; top 1%)</li>
+              <li><strong>JEE Advanced 2023:</strong> AIR 9,825</li>
+              <li><strong>DSA:</strong> Solved 400+ algorithmic problems.</li>
+              <li><strong>Data Analytics with Python</strong> — NPTEL, IIT Roorkee (probability, statistical inference, regression analysis)</li>
+              <li><strong>Industrial Internet of Things 4.0</strong> — NPTEL (coursework in IoT)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Contact -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <p class="eyebrow"><span class="accent-cyan">05 /</span> CONTACT</p>
+        <h2 class="section-title">Let's work together.</h2>
+        <a class="contact-email" href="mailto:sakshamchopra549@gmail.com">
+          sakshamchopra549@gmail.com <span aria-hidden="true">↗</span>
+        </a>
+        <div class="social-row contact-socials">
+          <a class="social-link" href="tel:+918447968842">+91-8447968842</a>
+          <a class="social-link" href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="social-link" href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
     </section>
   </main>
-  <footer class="wrap foot"><p>© <span id="year">2026</span> Saksham Chopra. Built with plain HTML, CSS and JavaScript.</p></footer>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Saksham Chopra</span>
+      <a href="#top" class="back-top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
